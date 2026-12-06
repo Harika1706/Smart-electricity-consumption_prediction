@@ -25,7 +25,6 @@ This project uses Python and Machine Learning to analyze electricity consumption
 - models/ - Saved Machine Learning model
 - analysis.py - Electricity data analysis
 - prediction.py - Model training and prediction
-- test_model.py - Load saved model and predict
 - main.py - Main project execution file
 
 ## Features
